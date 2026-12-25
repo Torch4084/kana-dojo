@@ -467,5 +467,12 @@
   "english": "really",
   "region": "Kansai",
   "note": "Very common in Osaka/Kyoto speech. (Set 3)"
-}  
+},
+  {
+    "dialect": "よか",
+    "standardJapanese": "いい",
+    "english": "good",
+    "region": "Kyushu",
+    "note": "Common Kyushu replacement. (Set 1)"
+  }
 ]
